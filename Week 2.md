@@ -1,0 +1,2 @@
+# Week 2
+In week 2 ben ik overgestapt van hash-based routing naar path-based routing. Hiervoor gebruik ik de HTML5 history api. Meer over de verschillen tussen deze twee is te lezen bij: [Routing](https://github.com/Laurens256/web-app-from-scratch-2223/wiki/Routing).
