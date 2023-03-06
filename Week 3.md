@@ -10,5 +10,8 @@ In de originele Fire Red Pokédex kan je filteren op de habitat van de Pokémon.
 
 <p align="center">
   <img src="./img/week-3-filters.png" alt="filters pagina week 3" />
-  Details pagina met placeholder image rechts
+  Filters pagina met placeholder image
 </p>
+
+### Footer / Controls
+Een van de dingen waar ik deze week druk mee bezig was, was de footer en de controls die hierin staan. Net zoals in de echte games, staan er in de footer een aantal controls waarmee de pagina bestuurt kan worden. Ik wil deze controls in mijn applicatie graag ook laten werken dmv het toetsenbord.
